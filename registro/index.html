@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro BioAccess</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Registro de Usuario</h1>
+
+<form id="formRegistro">
+
+<input type="text" id="nombre" placeholder="Nombre completo" required>
+<input type="text" id="matricula" placeholder="Matrícula" required>
+<input type="email" id="correo" placeholder="Correo" required>
+
+<button type="button" onclick="iniciarCamara()">Activar cámara</button>
+
+<video id="video" autoplay></video>
+
+<button type="button" onclick="capturarRostros()">Capturar Rostro</button>
+
+<p id="estado"></p>
+
+<button type="submit">Registrar</button>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
